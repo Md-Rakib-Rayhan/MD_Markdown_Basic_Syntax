@@ -1,0 +1,152 @@
+---Markdown--
+
+
+Note: Markdown accepts HTML syntax, so we can use it here as well.
+
+
+1. what & why README.md?
+
+=   A README.md is a file that provides essential information about a project, written in Markdown format to allow for easy formatting. 
+
+
+
+2. How to make a comment
+
+= <!-- Comment -->
+
+
+
+3. Normal text & new line 
+
+= Normal text:  Just write any text.
+= New line   : Use two space end of line or use "<br>"
+
+
+
+4. Horizontal rule
+
+= use "---" or "<hr>"
+
+
+
+5. Headings
+=
+    # Md Rakib Rayhan h1
+    ## Md Rakib Rayhan h2
+    ### Md Rakib Rayhan h3
+    #### Md Rakib Rayhan h4
+    ##### Md Rakib Rayhan h5
+    ###### Md Rakib Rayhan h6
+
+
+
+6. Paragraph
+
+= <p>Hi I am here with peragraph</p>
+
+
+
+7. italic
+=
+    _This is italic text_
+or
+    <i>This is italic text</i>  
+
+
+
+8. bold
+
+= __This is bold text__
+
+
+
+9. strikethrough
+=
+    ~~hihihihihihi~~
+or
+    <del>hihihihihihi</del>
+
+
+
+10. inline code block
+
+= `<h1>This is Heading</h1>`
+
+
+
+11. Multiple line code block
+=
+    ```
+    <h1>This is Heading</h1>
+    <p>This is p tag</p>
+    ```
+
+or for better view:
+
+    ```html
+    <h1>This is Heading</h1>
+    <p>This is p tag</p>
+    ```
+
+    ```javascript
+    console.log("Hello");
+```
+
+
+
+12. List
+=
+Order:
+    1. Item1
+    2. Item2
+
+Unorder:
+    - Item1
+    - Item2
+
+Both:
+    - Item1
+        - item1
+        - item2
+    - Item2
+        1. item1
+        2. item2
+
+
+
+13. Link
+=
+just paste normal link:
+    https://www.youtube.com
+
+Disable Link:
+    `https://www.youtube.com`
+
+Short form link (youtube):
+    [youtube](https://www.youtube.com)
+
+
+
+14. Image
+=
+    ![rakib](download.jpg)
+
+Use html tag for size control:
+    <img src="download.jpg" width="100" title="Rakib">
+
+
+
+15. Emoji
+= 😍 (just paste it)
+
+
+
+16. Table 
+=
+| Name | Email |
+| ---- | ----- |
+| Rakib | md@gmail.com |
+| Rayhan | Raya@gmail.com |
+
+
+
