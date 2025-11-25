@@ -157,7 +157,7 @@ https://www.youtube.com
 [x]: https://www.x.com
 
 <!-- new name -->
-[youtube](fb)  
+[Facebook](fb)  
 [X](x)
 
 
@@ -210,7 +210,7 @@ https://www.youtube.com
 <!-- Task List -->
 - [x] Task1
 - [x] Task2
-- [] Task3
+- [ ] Task3
 
 
 
